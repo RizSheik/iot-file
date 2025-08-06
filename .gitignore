@@ -1,7 +1,7 @@
-# Dependency directories
+# Dependencies
 node_modules/
 
-# Build output
+# Build files
 .next/
 dist/
 build/
@@ -11,24 +11,27 @@ out/
 .env*
 !.env.example
 
-# Log files
+# Firebase
+.firebase/
+.firebaserc
+firebase-debug.log
+firebase-export*.json
+
+# Logs
 *.log
 logs/
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor/IDE settings
+# Editor/IDE
 .vscode/
 .idea/
 
-# Firebase specific
-.firebase/
-.firebaserc
+# System files
+.DS_Store
+Thumbs.db
 
 # Test coverage
 coverage/
+.nyc_output/
 
-# Serverless directories
+# Serverless
 .serverless/
